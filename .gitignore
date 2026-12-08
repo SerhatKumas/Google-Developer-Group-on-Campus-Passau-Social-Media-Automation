@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.n8n/
+.n8n-data/
+credentials/
+backups/
+executions/
+coverage/
+*.sqlite*
+*.pem
+*.key
+*.log
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "eventId": "example-workshop-001",
+  "revision": 1,
+  "titles": { "en": "Example campus workshop", "de": "Beispiel-Workshop am Campus" },
+  "eventStartsAt": "2027-01-15T17:00:00Z",
+  "publishAt": "2027-01-12T16:00:00Z",
+  "timezone": "Europe/Berlin",
+  "eventUrl": "https://example.invalid/workshop",
+  "destination": "mock-campus-channel"
+}
